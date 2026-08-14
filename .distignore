@@ -1,0 +1,8 @@
+# Files excluded from the distributed plugin build (e.g. `wp dist-archive`).
+# GitHub/dev-only assets — WordPress.org uses readme.txt, not README.md.
+/.git
+/.github
+/.gitignore
+/.distignore
+/README.md
+/node_modules

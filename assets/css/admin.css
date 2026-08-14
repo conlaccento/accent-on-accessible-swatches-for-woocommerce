@@ -1,0 +1,24 @@
+.ivsw-color-field .wp-picker-container {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.ivsw-color-field .description {
+	margin-top: 6px;
+}
+
+.ivsw-image-preview {
+	display: block;
+	margin-bottom: 8px;
+}
+
+.ivsw-image-preview img {
+	max-width: 80px;
+	height: auto;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.ivsw-image-preview:empty {
+	margin-bottom: 0;
+}

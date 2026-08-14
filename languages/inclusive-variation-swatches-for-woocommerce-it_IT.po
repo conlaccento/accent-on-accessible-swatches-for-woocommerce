@@ -1,0 +1,116 @@
+# Copyright (C) 2026 Antonio Trifiro
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Inclusive Variation Swatches for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/inclusive-variation-swatches-for-woocommerce\n"
+"Last-Translator: Antonio Trifiro\n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-12T08:06:27+00:00\n"
+"PO-Revision-Date: 2026-08-12 10:20+0000\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: inclusive-variation-swatches-for-woocommerce\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: includes/Admin.php:63
+#: includes/Admin.php:83
+msgid "Swatch color"
+msgstr "Colore swatch"
+
+#: includes/Admin.php:66
+#: includes/Admin.php:89
+msgid "Pick the color shown for this option. Leave empty to fall back to a text label."
+msgstr "Scegli il colore mostrato per questa opzione. Lascia vuoto per usare un'etichetta testuale."
+
+#: includes/Admin.php:70
+#: includes/Admin.php:95
+msgid "Swatch image"
+msgstr "Immagine swatch"
+
+#: includes/Admin.php:119
+msgid "Select image"
+msgstr "Seleziona immagine"
+
+#: includes/Admin.php:122
+msgid "Remove image"
+msgstr "Rimuovi immagine"
+
+#: includes/Admin.php:125
+msgid "When set, the image swatch overrides the color for this option."
+msgstr "Se impostata, l'immagine ha la precedenza sul colore per questa opzione."
+
+#: includes/Frontend.php:24
+msgid "Clear"
+msgstr "Svuota"
+
+#. translators: %s = comma-separated names of options that just became unavailable.
+#: includes/Frontend.php:50
+#, php-format
+msgid "No longer available: %s"
+msgstr "Non più disponibile: %s"
+
+#: includes/Settings.php:60
+msgid "Inclusive Swatches"
+msgstr "Inclusive Swatches"
+
+#: includes/Settings.php:80
+msgid "Swatch display"
+msgstr "Aspetto degli swatch"
+
+#: includes/Settings.php:81
+msgid "Global appearance for all variation swatches. Colors and images per option are set on each attribute term (Products → Attributes → Configure terms)."
+msgstr "Aspetto globale di tutti gli swatch delle varianti. Colori e immagini per ciascuna opzione si impostano sul termine di ogni attributo (Prodotti → Attributi → Configura termini)."
+
+#: includes/Settings.php:86
+msgid "Shape"
+msgstr "Forma"
+
+#: includes/Settings.php:89
+msgid "Square"
+msgstr "Quadrato"
+
+#: includes/Settings.php:90
+msgid "Rounded"
+msgstr "Arrotondato"
+
+#: includes/Settings.php:91
+msgid "Circle"
+msgstr "Cerchio"
+
+#: includes/Settings.php:93
+msgid "Circle applies to color and image swatches; text labels stay pill-shaped."
+msgstr "Il cerchio si applica agli swatch colore e immagine; le etichette testuali restano a forma di pillola."
+
+#: includes/Settings.php:99
+msgid "Size"
+msgstr "Dimensione"
+
+#: includes/Settings.php:102
+msgid "Small"
+msgstr "Piccolo"
+
+#: includes/Settings.php:103
+msgid "Medium"
+msgstr "Medio"
+
+#: includes/Settings.php:104
+msgid "Large"
+msgstr "Grande"
+
+#: includes/Settings.php:106
+msgid "All sizes keep a minimum 24×24px target (WCAG 2.5.8)."
+msgstr "Tutte le dimensioni mantengono un target minimo di 24×24px (WCAG 2.5.8)."
+
+#: inclusive-variation-swatches-for-woocommerce.php:35
+msgid "Inclusive Variation Swatches requires WooCommerce to be active."
+msgstr "Inclusive Variation Swatches richiede che WooCommerce sia attivo."
+
+#: templates/swatch-group.php:14
+#: templates/swatch-group.php:68
+#: templates/swatch-group.php:82
+msgid "out of stock"
+msgstr "esaurito"

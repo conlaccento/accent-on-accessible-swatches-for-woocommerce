@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.sublime-*
+
+# Dependencies / build artifacts (none yet — future-proofing)
+node_modules/
+vendor/
+
+# Keep the shipped translations (.pot/.po/.mo) tracked — they are part of the plugin.
