@@ -68,4 +68,4 @@ Issues and pull requests are welcome. Please keep accessibility as the first-cla
 
 ## License
 
-[GPL-2.0-or-later](LICENSE). © Antonio Trifiro.
+[GPL-2.0-or-later](LICENSE). © Antonio Trifirò.
