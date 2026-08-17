@@ -5,6 +5,10 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// This template is included from IVSW\Frontend::render_swatches(); the variables
+// below live in that method's scope, not the global namespace.
+// phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
+
 $group_classes = [
 	'ivsw-swatch-group',
 	'ivsw-swatch-group--shape-' . $shape,

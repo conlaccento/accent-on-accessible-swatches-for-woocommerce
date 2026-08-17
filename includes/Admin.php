@@ -44,6 +44,9 @@ class Admin {
 		if ( ! in_array( $hook, [ 'edit-tags.php', 'term.php' ], true ) ) {
 			return;
 		}
+		// Reading the taxonomy from the query only to decide whether to enqueue
+		// admin assets on this screen — no form data is processed, so no nonce.
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		$taxonomy = isset( $_GET['taxonomy'] ) ? sanitize_key( wp_unslash( $_GET['taxonomy'] ) ) : '';
 		if ( 0 !== strpos( $taxonomy, 'pa_' ) ) {
 			return;

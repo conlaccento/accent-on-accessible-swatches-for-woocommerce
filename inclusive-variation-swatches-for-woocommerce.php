@@ -9,8 +9,9 @@
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: inclusive-variation-swatches-for-woocommerce
  * Domain Path: /languages
- * Requires at least: 6.4
+ * Requires at least: 6.7
  * Requires PHP: 7.4
+ * Requires Plugins: woocommerce
  * WC requires at least: 8.0
  * WC tested up to: 9.9
  */
@@ -26,16 +27,6 @@ add_action( 'before_woocommerce_init', function () {
 	if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
 	}
-} );
-
-// Load bundled translations (e.g. the shipped it_IT). WP.org language packs in
-// wp-content/languages/plugins/ still take precedence when present.
-add_action( 'init', function () {
-	load_plugin_textdomain(
-		'inclusive-variation-swatches-for-woocommerce',
-		false,
-		dirname( plugin_basename( __FILE__ ) ) . '/languages'
-	);
 } );
 
 add_action( 'plugins_loaded', function () {

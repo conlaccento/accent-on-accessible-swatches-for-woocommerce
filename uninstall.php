@@ -21,8 +21,8 @@ function ivsw_uninstall_cleanup(): void {
 }
 
 if ( is_multisite() ) {
-	foreach ( get_sites( [ 'fields' => 'ids' ] ) as $site_id ) {
-		switch_to_blog( (int) $site_id );
+	foreach ( get_sites( [ 'fields' => 'ids' ] ) as $ivsw_site_id ) {
+		switch_to_blog( (int) $ivsw_site_id );
 		ivsw_uninstall_cleanup();
 		restore_current_blog();
 	}
