@@ -57,7 +57,7 @@ class Settings {
 	 * @return array<string,string>
 	 */
 	public function add_tab( array $tabs ): array {
-		$tabs[ self::TAB_ID ] = __( 'Inclusive Swatches', 'inclusive-variation-swatches-for-woocommerce' );
+		$tabs[ self::TAB_ID ] = __( 'Inclusive Swatches', 'accent-on-inclusive-swatches-for-woocommerce' );
 		return $tabs;
 	}
 
@@ -77,33 +77,33 @@ class Settings {
 			[
 				'type'  => 'title',
 				'id'    => 'ivsw_settings_title',
-				'title' => __( 'Swatch display', 'inclusive-variation-swatches-for-woocommerce' ),
-				'desc'  => __( 'Global appearance for all variation swatches. Colors and images per option are set on each attribute term (Products → Attributes → Configure terms).', 'inclusive-variation-swatches-for-woocommerce' ),
+				'title' => __( 'Swatch display', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'desc'  => __( 'Global appearance for all variation swatches. Colors and images per option are set on each attribute term (Products → Attributes → Configure terms).', 'accent-on-inclusive-swatches-for-woocommerce' ),
 			],
 			[
 				'type'     => 'select',
 				'id'       => 'ivsw_settings[shape]',
-				'title'    => __( 'Shape', 'inclusive-variation-swatches-for-woocommerce' ),
+				'title'    => __( 'Shape', 'accent-on-inclusive-swatches-for-woocommerce' ),
 				'default'  => 'rounded',
 				'options'  => [
-					'square'  => __( 'Square', 'inclusive-variation-swatches-for-woocommerce' ),
-					'rounded' => __( 'Rounded', 'inclusive-variation-swatches-for-woocommerce' ),
-					'circle'  => __( 'Circle', 'inclusive-variation-swatches-for-woocommerce' ),
+					'square'  => __( 'Square', 'accent-on-inclusive-swatches-for-woocommerce' ),
+					'rounded' => __( 'Rounded', 'accent-on-inclusive-swatches-for-woocommerce' ),
+					'circle'  => __( 'Circle', 'accent-on-inclusive-swatches-for-woocommerce' ),
 				],
-				'desc'     => __( 'Circle applies to color and image swatches; text labels stay pill-shaped.', 'inclusive-variation-swatches-for-woocommerce' ),
+				'desc'     => __( 'Circle applies to color and image swatches; text labels stay pill-shaped.', 'accent-on-inclusive-swatches-for-woocommerce' ),
 				'desc_tip' => true,
 			],
 			[
 				'type'     => 'select',
 				'id'       => 'ivsw_settings[size]',
-				'title'    => __( 'Size', 'inclusive-variation-swatches-for-woocommerce' ),
+				'title'    => __( 'Size', 'accent-on-inclusive-swatches-for-woocommerce' ),
 				'default'  => 'm',
 				'options'  => [
-					's' => __( 'Small', 'inclusive-variation-swatches-for-woocommerce' ),
-					'm' => __( 'Medium', 'inclusive-variation-swatches-for-woocommerce' ),
-					'l' => __( 'Large', 'inclusive-variation-swatches-for-woocommerce' ),
+					's' => __( 'Small', 'accent-on-inclusive-swatches-for-woocommerce' ),
+					'm' => __( 'Medium', 'accent-on-inclusive-swatches-for-woocommerce' ),
+					'l' => __( 'Large', 'accent-on-inclusive-swatches-for-woocommerce' ),
 				],
-				'desc'     => __( 'All sizes keep a minimum 24×24px target (WCAG 2.5.8).', 'inclusive-variation-swatches-for-woocommerce' ),
+				'desc'     => __( 'All sizes keep a minimum 24×24px target (WCAG 2.5.8).', 'accent-on-inclusive-swatches-for-woocommerce' ),
 				'desc_tip' => true,
 			],
 			[

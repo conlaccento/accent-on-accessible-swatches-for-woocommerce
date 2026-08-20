@@ -1,6 +1,6 @@
 <?php
 /**
- * Uninstall cleanup for Inclusive Variation Swatches for WooCommerce.
+ * Uninstall cleanup for Accent-On Inclusive Swatches for WooCommerce.
  *
  * Runs only when the user deletes the plugin from the admin. Removes the global
  * settings option and the per-term swatch meta (color/image); leaves everything

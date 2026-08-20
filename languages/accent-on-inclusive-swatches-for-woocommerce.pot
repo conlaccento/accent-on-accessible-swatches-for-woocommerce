@@ -2,8 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Inclusive Variation Swatches for WooCommerce 0.1.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/inclusive-variation-swatches-for-woocommerce\n"
+"Project-Id-Version: Accent-On Inclusive Swatches for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accent-on-inclusive-swatches-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -12,25 +12,25 @@ msgstr ""
 "POT-Creation-Date: 2026-08-12T08:06:27+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: inclusive-variation-swatches-for-woocommerce\n"
+"X-Domain: accent-on-inclusive-swatches-for-woocommerce\n"
 
 #. Plugin Name of the plugin
-#: inclusive-variation-swatches-for-woocommerce.php
-msgid "Inclusive Variation Swatches for WooCommerce"
+#: accent-on-inclusive-swatches-for-woocommerce.php
+msgid "Accent-On Inclusive Swatches for WooCommerce"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: inclusive-variation-swatches-for-woocommerce.php
-msgid "https://wordpress.org/plugins/inclusive-variation-swatches-for-woocommerce/"
+#: accent-on-inclusive-swatches-for-woocommerce.php
+msgid "https://wordpress.org/plugins/accent-on-inclusive-swatches-for-woocommerce/"
 msgstr ""
 
 #. Description of the plugin
-#: inclusive-variation-swatches-for-woocommerce.php
+#: accent-on-inclusive-swatches-for-woocommerce.php
 msgid "Accessible WooCommerce variation swatches. WCAG 2.2 AA compliant — keyboard navigation, screen reader support, EAA/ADA ready."
 msgstr ""
 
 #. Author of the plugin
-#: inclusive-variation-swatches-for-woocommerce.php
+#: accent-on-inclusive-swatches-for-woocommerce.php
 msgid "Antonio Trifiro"
 msgstr ""
 
@@ -123,8 +123,8 @@ msgstr ""
 msgid "All sizes keep a minimum 24×24px target (WCAG 2.5.8)."
 msgstr ""
 
-#: inclusive-variation-swatches-for-woocommerce.php:35
-msgid "Inclusive Variation Swatches requires WooCommerce to be active."
+#: accent-on-inclusive-swatches-for-woocommerce.php:35
+msgid "Accent-On Inclusive Swatches requires WooCommerce to be active."
 msgstr ""
 
 #: templates/swatch-group.php:14

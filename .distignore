@@ -6,3 +6,5 @@
 /.distignore
 /README.md
 /node_modules
+# Translation files are handled by translate.wordpress.org, not bundled.
+/languages

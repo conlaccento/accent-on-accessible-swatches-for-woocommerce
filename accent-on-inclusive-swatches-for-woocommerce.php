@@ -1,13 +1,13 @@
 <?php
 /**
- * Plugin Name: Inclusive Variation Swatches for WooCommerce
- * Plugin URI:  https://wordpress.org/plugins/inclusive-variation-swatches-for-woocommerce/
+ * Plugin Name: Accent-On Inclusive Swatches for WooCommerce
+ * Plugin URI:  https://wordpress.org/plugins/accent-on-inclusive-swatches-for-woocommerce/
  * Description: Accessible WooCommerce variation swatches. WCAG 2.2 AA compliant — keyboard navigation, screen reader support, EAA/ADA ready.
  * Version:     0.1.0
  * Author:      Antonio Trifiro
  * License:     GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: inclusive-variation-swatches-for-woocommerce
+ * Text Domain: accent-on-inclusive-swatches-for-woocommerce
  * Domain Path: /languages
  * Requires at least: 6.7
  * Requires PHP: 7.4
@@ -33,7 +33,7 @@ add_action( 'plugins_loaded', function () {
 	if ( ! class_exists( 'WooCommerce' ) ) {
 		add_action( 'admin_notices', function () {
 			echo '<div class="notice notice-error"><p>' .
-				esc_html__( 'Inclusive Variation Swatches requires WooCommerce to be active.', 'inclusive-variation-swatches-for-woocommerce' ) .
+				esc_html__( 'Accent-On Inclusive Swatches requires WooCommerce to be active.', 'accent-on-inclusive-swatches-for-woocommerce' ) .
 				'</p></div>';
 		} );
 		return;

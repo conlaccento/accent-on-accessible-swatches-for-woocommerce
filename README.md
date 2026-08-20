@@ -1,8 +1,8 @@
 <p align="center">
-  <img src=".github/banner.png" alt="Inclusive Variation Swatches for WooCommerce" width="100%">
+  <img src=".github/banner.png" alt="Accent-On Inclusive Swatches for WooCommerce" width="100%">
 </p>
 
-# Inclusive Variation Swatches for WooCommerce
+# Accent-On Inclusive Swatches for WooCommerce
 
 ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-6.4%2B-21759b)
@@ -17,7 +17,7 @@ Most swatch plugins render `<div>` elements patched with JavaScript, which are i
 
 ## Why it's different
 
-| | Typical swatch plugins | Inclusive Variation Swatches |
+| | Typical swatch plugins | Accent-On Inclusive Swatches |
 |---|---|---|
 | Markup | `<div>` + JavaScript | Semantic `<fieldset>` + `<input type="radio">` |
 | Keyboard | Broken or partial | Native (Tab + arrow keys) |

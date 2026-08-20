@@ -15,7 +15,7 @@ $group_classes = [
 	'ivsw-swatch-group--size-' . $size,
 ];
 ?>
-<fieldset class="<?php echo esc_attr( implode( ' ', $group_classes ) ); ?>" data-attribute="<?php echo esc_attr( $attribute ); ?>" data-oos-label="<?php echo esc_attr__( 'out of stock', 'inclusive-variation-swatches-for-woocommerce' ); ?>">
+<fieldset class="<?php echo esc_attr( implode( ' ', $group_classes ) ); ?>" data-attribute="<?php echo esc_attr( $attribute ); ?>" data-oos-label="<?php echo esc_attr__( 'out of stock', 'accent-on-inclusive-swatches-for-woocommerce' ); ?>">
 	<legend class="ivsw-legend screen-reader-text"><?php echo esc_html( $attribute_label ); ?></legend>
 
 	<?php foreach ( $options as $option ) :
@@ -69,7 +69,7 @@ $group_classes = [
 		<?php echo '' !== $style ? 'style="' . esc_attr( $style ) . '"' : ''; ?>
 	>
 		<span class="ivsw-visually-hidden"><?php echo esc_html( $label ); ?><span class="ivsw-swatch-status"><?php
-			echo $is_oos ? ' (' . esc_html__( 'out of stock', 'inclusive-variation-swatches-for-woocommerce' ) . ')' : '';
+			echo $is_oos ? ' (' . esc_html__( 'out of stock', 'accent-on-inclusive-swatches-for-woocommerce' ) . ')' : '';
 		?></span></span>
 		<?php if ( 'image' === $type ) : ?>
 			<?php echo wp_get_attachment_image( $image_id, 'woocommerce_gallery_thumbnail', false, [ 'alt' => '', 'class' => 'ivsw-swatch__img' ] ); ?>
@@ -83,7 +83,7 @@ $group_classes = [
 		// hoverable (CSS bridge), persistent.
 		if ( 'label' !== $type ) : ?>
 		<span class="ivsw-tooltip" aria-hidden="true"><span class="ivsw-tooltip__name"><?php echo esc_html( $label ); ?></span><span class="ivsw-tooltip__status"><?php
-			echo $is_oos ? ' (' . esc_html__( 'out of stock', 'inclusive-variation-swatches-for-woocommerce' ) . ')' : '';
+			echo $is_oos ? ' (' . esc_html__( 'out of stock', 'accent-on-inclusive-swatches-for-woocommerce' ) . ')' : '';
 		?></span></span>
 		<?php endif; ?>
 	</label>
