@@ -21,7 +21,7 @@ class Frontend {
 	 */
 	public function accessible_reset_link( string $link ): string {
 		return '<button type="button" class="reset_variations">' .
-			esc_html__( 'Clear', 'accent-on-inclusive-swatches-for-woocommerce' ) .
+			esc_html__( 'Clear', 'accent-on-accessible-swatches-for-woocommerce' ) .
 			'</button>';
 	}
 
@@ -47,7 +47,7 @@ class Frontend {
 			'ivswL10n',
 			[
 				/* translators: %s = comma-separated names of options that just became unavailable. */
-				'unavailable' => __( 'No longer available: %s', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'unavailable' => __( 'No longer available: %s', 'accent-on-accessible-swatches-for-woocommerce' ),
 			]
 		);
 	}

@@ -1,4 +1,4 @@
-=== Accent-On Inclusive Swatches for WooCommerce ===
+=== Accent-On Accessible Swatches for WooCommerce ===
 Contributors: conlaccento
 Tags: swatches, woocommerce, variations, accessibility, wcag
 Requires at least: 6.7
@@ -12,7 +12,7 @@ Replace WooCommerce variation dropdowns with accessible swatches — fully keybo
 
 == Description ==
 
-**Accent-On Inclusive Swatches for WooCommerce** replaces the default WooCommerce variation dropdowns with color, image, and text swatches that are accessible out of the box.
+**Accent-On Accessible Swatches for WooCommerce** replaces the default WooCommerce variation dropdowns with color, image, and text swatches that are accessible out of the box.
 
 Unlike other swatch plugins, it is built on semantic HTML (`<fieldset>` + `<input type="radio">`) instead of `<div>` elements patched with JavaScript. The swatches work without custom ARIA, are operable from the keyboard, and are announced correctly by screen readers. The result:
 
@@ -36,10 +36,10 @@ Unlike other swatch plugins, it is built on semantic HTML (`<fieldset>` + `<inpu
 
 == Installation ==
 
-1. Upload the `accent-on-inclusive-swatches-for-woocommerce` folder to `/wp-content/plugins/`, or install it from the Plugins screen.
+1. Upload the `accent-on-accessible-swatches-for-woocommerce` folder to `/wp-content/plugins/`, or install it from the Plugins screen.
 2. Activate the plugin from the **Plugins** menu in WordPress.
 3. Set a color or image per option under **Products → Attributes**, then **Configure terms** for the attribute (e.g. a color per "Color" term). Options with no color or image render as accessible text swatches.
-4. Adjust the global shape and size under **WooCommerce → Settings → Inclusive Swatches**.
+4. Adjust the global shape and size under **WooCommerce → Settings → Accessible Swatches**.
 5. That's it — swatches replace the dropdowns automatically on all variable product pages.
 
 == Frequently Asked Questions ==

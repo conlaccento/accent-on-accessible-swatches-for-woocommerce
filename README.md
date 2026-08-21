@@ -1,8 +1,8 @@
 <p align="center">
-  <img src=".github/banner.png" alt="Accent-On Inclusive Swatches for WooCommerce" width="100%">
+  <img src=".github/banner.png" alt="Accent-On Accessible Swatches for WooCommerce" width="100%">
 </p>
 
-# Accent-On Inclusive Swatches for WooCommerce
+# Accent-On Accessible Swatches for WooCommerce
 
 ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-6.4%2B-21759b)
@@ -17,7 +17,7 @@ Most swatch plugins render `<div>` elements patched with JavaScript, which are i
 
 ## Why it's different
 
-| | Typical swatch plugins | Accent-On Inclusive Swatches |
+| | Typical swatch plugins | Accent-On Accessible Swatches |
 |---|---|---|
 | Markup | `<div>` + JavaScript | Semantic `<fieldset>` + `<input type="radio">` |
 | Keyboard | Broken or partial | Native (Tab + arrow keys) |
@@ -48,7 +48,7 @@ Most swatch plugins render `<div>` elements patched with JavaScript, which are i
 
 1. Copy the plugin folder to `wp-content/plugins/` and activate it (requires WooCommerce).
 2. Set a color or image per option under **Products → Attributes → Configure terms**. Options with no color or image render as accessible text swatches.
-3. Adjust the global shape and size under **WooCommerce → Settings → Inclusive Swatches**.
+3. Adjust the global shape and size under **WooCommerce → Settings → Accessible Swatches**.
 
 Swatches then replace the dropdowns automatically on every variable product page.
 

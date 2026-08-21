@@ -6,7 +6,7 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Global swatch appearance settings, surfaced as a WooCommerce settings tab
- * (WooCommerce → Settings → Inclusive Swatches). Stored as a single option
+ * (WooCommerce → Settings → Accessible Swatches). Stored as a single option
  * array via WooCommerce's array-style field ids (`ivsw_settings[key]`), which
  * WC_Admin_Settings reads and saves natively.
  */
@@ -57,7 +57,7 @@ class Settings {
 	 * @return array<string,string>
 	 */
 	public function add_tab( array $tabs ): array {
-		$tabs[ self::TAB_ID ] = __( 'Inclusive Swatches', 'accent-on-inclusive-swatches-for-woocommerce' );
+		$tabs[ self::TAB_ID ] = __( 'Accessible Swatches', 'accent-on-accessible-swatches-for-woocommerce' );
 		return $tabs;
 	}
 
@@ -77,33 +77,33 @@ class Settings {
 			[
 				'type'  => 'title',
 				'id'    => 'ivsw_settings_title',
-				'title' => __( 'Swatch display', 'accent-on-inclusive-swatches-for-woocommerce' ),
-				'desc'  => __( 'Global appearance for all variation swatches. Colors and images per option are set on each attribute term (Products → Attributes → Configure terms).', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'title' => __( 'Swatch display', 'accent-on-accessible-swatches-for-woocommerce' ),
+				'desc'  => __( 'Global appearance for all variation swatches. Colors and images per option are set on each attribute term (Products → Attributes → Configure terms).', 'accent-on-accessible-swatches-for-woocommerce' ),
 			],
 			[
 				'type'     => 'select',
 				'id'       => 'ivsw_settings[shape]',
-				'title'    => __( 'Shape', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'title'    => __( 'Shape', 'accent-on-accessible-swatches-for-woocommerce' ),
 				'default'  => 'rounded',
 				'options'  => [
-					'square'  => __( 'Square', 'accent-on-inclusive-swatches-for-woocommerce' ),
-					'rounded' => __( 'Rounded', 'accent-on-inclusive-swatches-for-woocommerce' ),
-					'circle'  => __( 'Circle', 'accent-on-inclusive-swatches-for-woocommerce' ),
+					'square'  => __( 'Square', 'accent-on-accessible-swatches-for-woocommerce' ),
+					'rounded' => __( 'Rounded', 'accent-on-accessible-swatches-for-woocommerce' ),
+					'circle'  => __( 'Circle', 'accent-on-accessible-swatches-for-woocommerce' ),
 				],
-				'desc'     => __( 'Circle applies to color and image swatches; text labels stay pill-shaped.', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'desc'     => __( 'Circle applies to color and image swatches; text labels stay pill-shaped.', 'accent-on-accessible-swatches-for-woocommerce' ),
 				'desc_tip' => true,
 			],
 			[
 				'type'     => 'select',
 				'id'       => 'ivsw_settings[size]',
-				'title'    => __( 'Size', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'title'    => __( 'Size', 'accent-on-accessible-swatches-for-woocommerce' ),
 				'default'  => 'm',
 				'options'  => [
-					's' => __( 'Small', 'accent-on-inclusive-swatches-for-woocommerce' ),
-					'm' => __( 'Medium', 'accent-on-inclusive-swatches-for-woocommerce' ),
-					'l' => __( 'Large', 'accent-on-inclusive-swatches-for-woocommerce' ),
+					's' => __( 'Small', 'accent-on-accessible-swatches-for-woocommerce' ),
+					'm' => __( 'Medium', 'accent-on-accessible-swatches-for-woocommerce' ),
+					'l' => __( 'Large', 'accent-on-accessible-swatches-for-woocommerce' ),
 				],
-				'desc'     => __( 'All sizes keep a minimum 24×24px target (WCAG 2.5.8).', 'accent-on-inclusive-swatches-for-woocommerce' ),
+				'desc'     => __( 'All sizes keep a minimum 24×24px target (WCAG 2.5.8).', 'accent-on-accessible-swatches-for-woocommerce' ),
 				'desc_tip' => true,
 			],
 			[

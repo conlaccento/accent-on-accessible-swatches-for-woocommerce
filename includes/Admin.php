@@ -63,14 +63,14 @@ class Admin {
 		?>
 		<?php wp_nonce_field( self::NONCE_ACTION, self::NONCE_NAME ); ?>
 		<div class="form-field ivsw-color-field">
-			<label for="ivsw-color"><?php esc_html_e( 'Swatch color', 'accent-on-inclusive-swatches-for-woocommerce' ); ?></label>
+			<label for="ivsw-color"><?php esc_html_e( 'Swatch color', 'accent-on-accessible-swatches-for-woocommerce' ); ?></label>
 			<input type="text" name="ivsw_color" id="ivsw-color" value="" class="ivsw-color-picker" data-default-color="" />
 			<p class="description">
-				<?php esc_html_e( 'Pick the color shown for this option. Leave empty to fall back to a text label.', 'accent-on-inclusive-swatches-for-woocommerce' ); ?>
+				<?php esc_html_e( 'Pick the color shown for this option. Leave empty to fall back to a text label.', 'accent-on-accessible-swatches-for-woocommerce' ); ?>
 			</p>
 		</div>
 		<div class="form-field ivsw-image-field">
-			<label for="ivsw-image-button"><?php esc_html_e( 'Swatch image', 'accent-on-inclusive-swatches-for-woocommerce' ); ?></label>
+			<label for="ivsw-image-button"><?php esc_html_e( 'Swatch image', 'accent-on-accessible-swatches-for-woocommerce' ); ?></label>
 			<?php $this->image_controls( 0 ); ?>
 		</div>
 		<?php
@@ -83,19 +83,19 @@ class Admin {
 		?>
 		<tr class="form-field ivsw-color-field">
 			<th scope="row">
-				<label for="ivsw-color"><?php esc_html_e( 'Swatch color', 'accent-on-inclusive-swatches-for-woocommerce' ); ?></label>
+				<label for="ivsw-color"><?php esc_html_e( 'Swatch color', 'accent-on-accessible-swatches-for-woocommerce' ); ?></label>
 			</th>
 			<td>
 				<?php wp_nonce_field( self::NONCE_ACTION, self::NONCE_NAME ); ?>
 				<input type="text" name="ivsw_color" id="ivsw-color" value="<?php echo esc_attr( $color ); ?>" class="ivsw-color-picker" data-default-color="" />
 				<p class="description">
-					<?php esc_html_e( 'Pick the color shown for this option. Leave empty to fall back to a text label.', 'accent-on-inclusive-swatches-for-woocommerce' ); ?>
+					<?php esc_html_e( 'Pick the color shown for this option. Leave empty to fall back to a text label.', 'accent-on-accessible-swatches-for-woocommerce' ); ?>
 				</p>
 			</td>
 		</tr>
 		<tr class="form-field ivsw-image-field">
 			<th scope="row">
-				<label for="ivsw-image-button"><?php esc_html_e( 'Swatch image', 'accent-on-inclusive-swatches-for-woocommerce' ); ?></label>
+				<label for="ivsw-image-button"><?php esc_html_e( 'Swatch image', 'accent-on-accessible-swatches-for-woocommerce' ); ?></label>
 			</th>
 			<td>
 				<?php $this->image_controls( $image_id ); ?>
@@ -119,13 +119,13 @@ class Admin {
 			?>
 		</span>
 		<button type="button" class="button ivsw-image-select" id="ivsw-image-button">
-			<?php esc_html_e( 'Select image', 'accent-on-inclusive-swatches-for-woocommerce' ); ?>
+			<?php esc_html_e( 'Select image', 'accent-on-accessible-swatches-for-woocommerce' ); ?>
 		</button>
 		<button type="button" class="button ivsw-image-remove"<?php echo $image_id ? '' : ' hidden'; ?>>
-			<?php esc_html_e( 'Remove image', 'accent-on-inclusive-swatches-for-woocommerce' ); ?>
+			<?php esc_html_e( 'Remove image', 'accent-on-accessible-swatches-for-woocommerce' ); ?>
 		</button>
 		<p class="description">
-			<?php esc_html_e( 'When set, the image swatch overrides the color for this option.', 'accent-on-inclusive-swatches-for-woocommerce' ); ?>
+			<?php esc_html_e( 'When set, the image swatch overrides the color for this option.', 'accent-on-accessible-swatches-for-woocommerce' ); ?>
 		</p>
 		<?php
 	}

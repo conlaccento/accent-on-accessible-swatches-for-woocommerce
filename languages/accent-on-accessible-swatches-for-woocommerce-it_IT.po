@@ -2,8 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Accent-On Inclusive Swatches for WooCommerce 0.1.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accent-on-inclusive-swatches-for-woocommerce\n"
+"Project-Id-Version: Accent-On Accessible Swatches for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accent-on-accessible-swatches-for-woocommerce\n"
 "Last-Translator: Antonio Trifiro\n"
 "Language-Team: Italiano\n"
 "Language: it_IT\n"
@@ -13,7 +13,7 @@ msgstr ""
 "POT-Creation-Date: 2026-08-12T08:06:27+00:00\n"
 "PO-Revision-Date: 2026-08-12 10:20+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: accent-on-inclusive-swatches-for-woocommerce\n"
+"X-Domain: accent-on-accessible-swatches-for-woocommerce\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: includes/Admin.php:63
@@ -54,8 +54,8 @@ msgid "No longer available: %s"
 msgstr "Non più disponibile: %s"
 
 #: includes/Settings.php:60
-msgid "Inclusive Swatches"
-msgstr "Inclusive Swatches"
+msgid "Accessible Swatches"
+msgstr "Accessible Swatches"
 
 #: includes/Settings.php:80
 msgid "Swatch display"
@@ -105,9 +105,9 @@ msgstr "Grande"
 msgid "All sizes keep a minimum 24×24px target (WCAG 2.5.8)."
 msgstr "Tutte le dimensioni mantengono un target minimo di 24×24px (WCAG 2.5.8)."
 
-#: accent-on-inclusive-swatches-for-woocommerce.php:35
-msgid "Accent-On Inclusive Swatches requires WooCommerce to be active."
-msgstr "Accent-On Inclusive Swatches richiede che WooCommerce sia attivo."
+#: accent-on-accessible-swatches-for-woocommerce.php:35
+msgid "Accent-On Accessible Swatches requires WooCommerce to be active."
+msgstr "Accent-On Accessible Swatches richiede che WooCommerce sia attivo."
 
 #: templates/swatch-group.php:14
 #: templates/swatch-group.php:68
