@@ -125,9 +125,40 @@
 	} );
 
 	// --- Dynamic availability ----------------------------------------------
-	// WooCommerce core prunes unavailable <option>s from each hidden <select>
-	// as the user selects attributes. We mirror that authoritative state onto
-	// the swatches instead of re-implementing variation matching.
+	// WooCommerce core prunes <option>s from each hidden <select> as the user
+	// selects attributes, but only for combinations that don't exist: options
+	// whose variations are all out of stock stay enabled. So an option counts
+	// as available only if it is still in the <select> AND some in-stock,
+	// purchasable variation matches it together with the other current choices.
+	// When WooCommerce loads variations via AJAX (large products) the form has
+	// no variation data; we then keep the server-rendered stock state.
+
+	// Radios rendered out of stock by the server, recorded before any sync.
+	const serverOos = new WeakSet();
+
+	// Current value of each attribute <select> in the form, keyed by name.
+	function currentChoices( form ) {
+		const choices = {};
+		form.querySelectorAll( '.variations select' ).forEach( function ( select ) {
+			choices[ select.name ] = select.value;
+		} );
+		return choices;
+	}
+
+	// Whether an in-stock, purchasable variation exists for `value` of `name`,
+	// given the other current choices. An empty value means "any" on either side.
+	function hasStock( variations, choices, name, value ) {
+		return variations.some( function ( variation ) {
+			if ( ! variation.is_in_stock || ! variation.is_purchasable ) {
+				return false;
+			}
+			const attrs = variation.attributes || {};
+			return Object.keys( attrs ).every( function ( key ) {
+				const wanted = key === name ? value : ( choices[ key ] || '' );
+				return attrs[ key ] === '' || wanted === '' || attrs[ key ] === wanted;
+			} );
+		} );
+	}
 
 	// The variant name without the "(esaurito)" status suffix.
 	function optionName( label ) {
@@ -197,19 +228,35 @@
 			return [];
 		}
 
-		const available = {};
+		const inSelect = {};
 		Array.prototype.forEach.call( select.options, function ( opt ) {
 			if ( opt.value ) {
-				available[ opt.value ] = true;
+				inSelect[ opt.value ] = true;
 			}
 		} );
+
+		// WooCommerce empties the <select> on reset ("Clear"): mirror it so no
+		// swatch stays visually selected.
+		if ( select.value === '' ) {
+			group.querySelectorAll( '.ivsw-radio:checked' ).forEach( function ( radio ) {
+				radio.checked = false;
+			} );
+			lastValid.delete( group );
+		}
+
+		const form       = group.closest( '.variations_form' );
+		const variations = form ? $( form ).data( 'product_variations' ) : null;
+		const choices    = form ? currentChoices( form ) : {};
 
 		const newlyUnavailable = [];
 		group.querySelectorAll( '.ivsw-radio' ).forEach( function ( radio ) {
 			const label = group.querySelector(
 				'label[for="' + CSS.escape( radio.id ) + '"]'
 			);
-			const name = setAvailability( radio, label, group, !! available[ radio.value ] );
+			const inStock = Array.isArray( variations )
+				? hasStock( variations, choices, radio.name, radio.value )
+				: ! serverOos.has( radio );
+			const name = setAvailability( radio, label, group, !! inSelect[ radio.value ] && inStock );
 			if ( name ) {
 				newlyUnavailable.push( name );
 			}
@@ -233,6 +280,12 @@
 	}
 
 	$( function () {
+		document.querySelectorAll( '.ivsw-radio' ).forEach( function ( radio ) {
+			if ( isUnavailable( radio ) ) {
+				serverOos.add( radio );
+			}
+		} );
+
 		// Seed the last valid selection from any pre-checked swatch.
 		document.querySelectorAll( '.ivsw-swatch-group' ).forEach( function ( group ) {
 			const checked = group.querySelector( '.ivsw-radio:checked' );

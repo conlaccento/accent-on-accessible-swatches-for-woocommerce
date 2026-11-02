@@ -4,7 +4,7 @@ Tags: swatches, woocommerce, variations, accessibility, wcag
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,10 +69,17 @@ It means your variation swatches meet the Web Content Accessibility Guidelines 2
 
 == Changelog ==
 
+= 1.0.1 =
+* Fix: out-of-stock variations were shown as available with WooCommerce's default settings. Swatches now reflect each variation's stock, including combinations (e.g. a color that is out of stock only in one size).
+* Fix: after "Clear", swatches no longer stay visually selected.
+
 = 1.0.0 =
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Out-of-stock variations are now marked and announced correctly with WooCommerce's default settings.
 
 = 1.0.0 =
 Initial release.

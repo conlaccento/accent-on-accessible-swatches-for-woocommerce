@@ -3,7 +3,7 @@
  * Plugin Name: Accent-On Accessible Swatches for WooCommerce
  * Plugin URI:  https://wordpress.org/plugins/accent-on-accessible-swatches-for-woocommerce/
  * Description: Accessible WooCommerce variation swatches. WCAG 2.2 AA compliant — keyboard navigation, screen reader support, EAA/ADA ready.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Antonio Trifiro
  * License:     GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'IVSW_VERSION', '1.0.0' );
+define( 'IVSW_VERSION', '1.0.1' );
 define( 'IVSW_FILE', __FILE__ );
 define( 'IVSW_DIR', plugin_dir_path( __FILE__ ) );
 define( 'IVSW_URL', plugin_dir_url( __FILE__ ) );
